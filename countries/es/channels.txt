@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Mon Nov 30 12:12:22 UTC 2026
+# Fecha: Tue Dec  1 00:27:12 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -274,7 +274,7 @@
 643054b1fc3be59477853717-67294a601055ef3897c73477 | The Emeril Lagasse Channel
 643054b1fc3be59477853717-674f6a6cf44561420465f9f3 | Animation+
 643054b1fc3be59477853717-6761f91555e174e95ccc4e4c | Tennis+
-643054b1fc3be59477853717-67884bd6d37f2fd48d6220db | Creator Television
+643054b1fc3be59477853717-67884bd6d37f2fd48d6220db | Creator TV
 643054b1fc3be59477853717-678fe7959407a53556d3e8eb | FRANCE 24
 643054b1fc3be59477853717-67a1a8ef2358ef4dd5c3018e | Lucha Plus
 643054b1fc3be59477853717-67c247c345ae99120c071586 | GFN Football TV
@@ -982,7 +982,6 @@ FR · beIN SPORTS MAX 8 | FR · beIN SPORTS MAX 8
 FR · beIN SPORTS MAX 9 | FR · beIN SPORTS MAX 9
 Factoría de Ficción | Factoría de Ficción
 Fashion TV (Rakuten TV) | Fashion TV (Rakuten TV)
-FashionTV | FashionTV
 Fast&amp;FunBox | Fast&amp;FunBox
 Fight Box HD | Fight Box
 Fight Time | Fight Time
