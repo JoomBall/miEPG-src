@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Mon Nov 30 12:12:17 UTC 2026
+# Fecha: Tue Dec  1 00:27:14 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
