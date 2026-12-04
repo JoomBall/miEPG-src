@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec  3 12:14:04 UTC 2026
+# Fecha: Fri Dec  4 00:25:39 UTC 2026
 
 51c75f7bb6f26ba1cd00002f | Little Stars Universe
 5421f71da6af422839419cb3 | CNN HEADLINES
@@ -416,6 +416,7 @@
 69eaa34817801c84fca05d94 | Always Funny
 69fa3faab9c0f0d444e64de3 | Pluto TV Pride
 6a065830853a01a827f6dd65 | Pluto TV Action Drama
+6a15c9cfee864509203dd2af | Teen Wolf
 6a28827ef4a627f3b07df1ea | Cheers
 6a2b0d669465b98649cd0ba1 | Charmed
 6a2b0e66c2b638404f0a4ffb | Ghost Whisperer
