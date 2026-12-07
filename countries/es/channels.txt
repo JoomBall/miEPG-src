@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Sun Dec  6 12:10:06 UTC 2026
+# Fecha: Mon Dec  7 00:20:37 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -603,9 +603,9 @@ DAZN Baloncesto | DAZN Baloncesto
 DAZN Bundesliga 2 | DAZN Bundesliga 2
 DAZN Bundesliga 3 | DAZN Bundesliga 3
 DAZN Bundesliga 4 | DAZN Bundesliga 4
-DAZN Bundesliga 5 | DAZN Bundesliga 5
 DAZN Bundesliga | DAZN Bundesliga
 DAZN F1 HD | DAZN F1
+DAZN LALIGA EA SPORTS 2 | DAZN LALIGA EA SPORTS 2
 DAZN LALIGA EA SPORTS | DAZN LALIGA EA SPORTS
 DAZN LaLiga 2 HD | DAZN LaLiga 2
 DAZN LaLiga 3 | DAZN LaLiga 3
@@ -625,8 +625,8 @@ DAZN National League 7 | DAZN National League 7
 DAZN National League | DAZN National League
 DAZN Premier League 2 | DAZN Premier League 2
 DAZN Premier League 3 | DAZN Premier League 3
-DAZN Premier League 4 | DAZN Premier League 4
 DAZN Premier League | DAZN Premier League
+DAZN Serie A 2 | DAZN Serie A 2
 DAZN Serie A | DAZN Serie A
 DAZN.1.Bar.es | DAZN 1 Bar
 DAZN.1.es | DAZN 1
