@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Mon Dec  7 12:11:32 UTC 2026
+# Fecha: Tue Dec  8 00:18:34 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -1274,7 +1274,6 @@ PT | Sporting TV HD | PT | Sporting TV
 PT | TRACE Urban HD | PT | TRACE Urban
 PTV Córdoba | PTV Córdoba
 PTV Granada | PTV Granada
-PTV Linares | PTV Linares
 PTV Málaga | PTV Málaga
 PTV Sevilla | PTV Sevilla
 Paramount.Network.es | Paramount Network
