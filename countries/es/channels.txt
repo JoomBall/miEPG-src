@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Wed Dec  9 12:12:51 UTC 2026
+# Fecha: Thu Dec 10 00:21:33 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -619,9 +619,6 @@ DAZN MotoGP | DAZN MotoGP
 DAZN National League 2 | DAZN National League 2
 DAZN National League 3 | DAZN National League 3
 DAZN National League 4 | DAZN National League 4
-DAZN National League 5 | DAZN National League 5
-DAZN National League 6 | DAZN National League 6
-DAZN National League 7 | DAZN National League 7
 DAZN National League | DAZN National League
 DAZN Premier League 2 | DAZN Premier League 2
 DAZN Premier League 3 | DAZN Premier League 3
@@ -721,6 +718,7 @@ ES1700003C6 | CJ ENM K-Novelas en Español
 ES170000433 | NEW K-MOVIES
 ES1700005ME | NEW KPOP
 ES17000065P | BABY SHARK TV
+ES1700007B1 | Manchester City
 ES1800003JN | BBC Food
 ES18000040D | BBC Lifestyle
 ES1800005H2 | BBC Historia
@@ -818,7 +816,7 @@ ES500008IU | FreeTV Clásico
 ES51000017V | Rally.TV FAST+
 ES700004C8 | Runtime Christmas
 ES7000056Z | Yu-Gi-Oh!
-ES700006IP | Rolling Stones Takeover
+ES700006IP | ELEVN
 ES7000088K | Space Live
 ES80000246 | Los asesinatos de Midsomer
 ES900001SH | Mr Bean Animated
