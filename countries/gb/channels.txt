@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Wed Dec  9 12:12:47 UTC 2026
+# Fecha: Thu Dec 10 00:21:33 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -382,6 +382,7 @@ GB1700005U8 | BABY SHARK TV
 GB17000066A | CJ ENM K-Reality
 GB1700007PK | NEW K-MOVIES
 GB17000088V | NEW KPOP
+GB17000096A | Manchester City
 GB1800002FA | 8 Out Of 10 Cats
 GB1800010BQ | Rainy Day Vibes
 GB1800011SF | Island Vibes
@@ -530,7 +531,7 @@ GB60000197 | Sky Arts
 GB60000381 | A New Life In The Sun
 GB700004ET | Pocoyo
 GB700006X7 | Terra Mater WILD
-GB700007MV | Rolling Stones Takeover
+GB700007MV | ELEVN
 GB800002OP | &amp;TV
 GB900003KR | Mr Bean Animated
 GB900005KI | Demand Drama
