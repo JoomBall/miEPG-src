@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec 10 12:13:00 UTC 2026
+# Fecha: Fri Dec 11 00:21:57 UTC 2026
 
 51c75f7bb6f26ba1cd00002f | Little Stars Universe
 5421f71da6af422839419cb3 | CNN HEADLINES
@@ -436,6 +436,7 @@
 6a7228e19307bc770a5b440c | El Capo
 6a7b7c50307dc8b67b372008 | La novia de Estambul
 6a8dd1d49547fd4fecc14d86 | UPN Sitcoms Pluto TV
+6a9741eb6d62a56d3b0df487 | FLS: Free Live Sports
 6aa043fe0c9f5239c2c508c2 | Pluto TV Recent Releases
 6aaadf258cc64f2b2b7dbe3c | Ani-Monsters
 6aab1ea02cfd341eb5036c5a | A&amp;E’s Alaska State Troopers
@@ -458,6 +459,11 @@
 6ad7a8411beb399aadd298d3 | Third Watch
 6ad7a903a4021a92c795cced | Strangely Addicting
 6ad7a97aa9b3de1ec8f609ad | Whose Line Is It Anyway
+6aeb65de887970b5077e2196 | FBI Files
+6aeb66ec8b949dfc56d2e574 | World’s Most Evil Killers
+6aeb6861a0c7adad77b5fa63 | Untold Stories of the ER
+6aeb692ff2095818bac4db50 | Dr. G: Medical Examiner
+6aeb69ece2d1f544c5f08906 | Highway to Heaven
 6afb376f5db95e3dacdebad9 | Paw Patrol Holiday Fireplace
 6b04d1bfbd09e527332ff91c | Pluto TV Mystery Drama
 metv | MeTV
