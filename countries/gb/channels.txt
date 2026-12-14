@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Mon Dec 14 00:23:54 UTC 2026
+# Fecha: Mon Dec 14 12:13:27 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -82,6 +82,7 @@
 6319f06067a3ee000708af95 | Haunt TV
 63693fa2bfa0690007ebc880 | Wicked Tuna
 63808dc806aa4700075f319a | Pluto TV Investigation
+63808f6ab313900007c5b1fa | It's a Wonderful Life
 639b558c73423d00071ce624 | More TV Crime
 63c1384e829c850007922ca4 | 5 Emergency Rescue
 63d91cc58795f30008678e9d | Bloodline Detectives
