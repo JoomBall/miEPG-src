@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Wed Dec 16 12:09:58 UTC 2026
+# Fecha: Thu Dec 17 00:16:35 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -629,6 +629,7 @@ DAZN National League | DAZN National League
 DAZN Premier League 2 | DAZN Premier League 2
 DAZN Premier League 3 | DAZN Premier League 3
 DAZN Premier League 4 | DAZN Premier League 4
+DAZN Premier League 5 | DAZN Premier League 5
 DAZN Premier League | DAZN Premier League
 DAZN Serie A 2 | DAZN Serie A 2
 DAZN Serie A | DAZN Serie A
@@ -888,7 +889,6 @@ ESBD2300004Y7 | Sol Música
 ESBD2600001ME | Tennis Channel
 ESBD2900001P9 | World Poker Tour
 ESBD3000002GP | Canal Sur Andalucía
-ESBD3200001EG | Motorvision
 ESBD3200002V5 | La Abeja Maya
 ESBD3400001AA | Negocios TV
 ESBD36000026Z | CNBC
