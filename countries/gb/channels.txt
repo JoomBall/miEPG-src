@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Wed Dec 16 12:10:07 UTC 2026
+# Fecha: Thu Dec 17 00:16:57 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -427,7 +427,6 @@ GB2600018PD | Top Movies - Rakuten TV
 GB2600019ON | Euronews LIVE
 GB2600020OP | Comedy Movies - Rakuten TV
 GB2600021LP | Reality - Rakuten TV
-GB2700001R6 | Get.Factual
 GB2700002F7 | Intervention
 GB2700003KS | Evolution Earth
 GB2700004BC | Duck Dynasty
@@ -480,6 +479,8 @@ GB3500003E5 | Keeping Up With...
 GB3600001XM | Medical Detectives
 GB3600002EB | The Osbournes
 GB3600003B3 | Dhar Mann TV
+GB3600005G0 | Ligue 1 TV
+GB3600006ZA | Scottish Professional Football League
 GB36000101C | Vevo Christmas
 GB3700002J0 | Strawberry Shortcake
 GB370000369 | Sonic The Hedgehog
