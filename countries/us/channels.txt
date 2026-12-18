@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec 17 12:09:01 UTC 2026
+# Fecha: Fri Dec 18 00:17:48 UTC 2026
 
 51c75f7bb6f26ba1cd00002f | Little Stars Universe
 5421f71da6af422839419cb3 | CNN HEADLINES
@@ -465,5 +465,7 @@
 6aeb692ff2095818bac4db50 | Dr. G: Medical Examiner
 6aeb69ece2d1f544c5f08906 | Highway to Heaven
 6afb376f5db95e3dacdebad9 | Paw Patrol Holiday Fireplace
+6afb3e44365deb3f0203e1f2 | Murdoch Mysteries
+6afc7b4b5db95e3dace4712e | Weeds &amp; Nurse Jackie
 6b04d1bfbd09e527332ff91c | Pluto TV Mystery Drama
 metv | MeTV
