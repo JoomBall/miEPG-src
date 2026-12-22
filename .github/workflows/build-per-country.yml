@@ -121,3 +121,79 @@ jobs:
           else
             echo "Nada que commitear en EPG"
           fi
+
+  build-es-test:
+    needs: build
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: epg-es-test
+    env:
+      activeTest: 'true'
+      IPTV_EPG_REV: '6fe6f2444bf5ad4950dd9128497187d09faa6e3b'
+      MAX_EPG_DAYS: '7'
+    steps:
+      - name: Checkout main
+        if: ${{ env.activeTest == 'true' }}
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        if: ${{ env.activeTest == 'true' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Download iptv-org capturadores
+        if: ${{ env.activeTest == 'true' }}
+        run: |
+          set -euo pipefail
+          git init "$RUNNER_TEMP/iptv-org"
+          git -C "$RUNNER_TEMP/iptv-org" remote add origin https://github.com/iptv-org/epg.git
+          git -C "$RUNNER_TEMP/iptv-org" fetch --depth 1 origin "$IPTV_EPG_REV"
+          git -C "$RUNNER_TEMP/iptv-org" checkout --detach FETCH_HEAD
+          npm --prefix "$RUNNER_TEMP/iptv-org" ci
+
+      - name: Generate and combine test EPGs
+        if: ${{ env.activeTest == 'true' }}
+        timeout-minutes: 90
+        run: |
+          set -euo pipefail
+          guides=()
+          index=0
+          while IFS= read -r source || [ -n "$source" ]; do
+            [ -n "$source" ] || continue
+            index=$((index + 1))
+            channels="$RUNNER_TEMP/iptv-channels-$index.xml"
+            guide="$RUNNER_TEMP/iptv-guide-$index.xml"
+            python3 tools/xmltv_combine.py prepare "$RUNNER_TEMP/iptv-org/$source" "$channels"
+            npm --prefix "$RUNNER_TEMP/iptv-org" run grab --- \
+              "--channels=$channels" "--output=$guide" --days=2 --timeout=15000 --maxConnections=5
+            guides+=("$guide")
+          done < countries/es-test/epgs.txt
+          [ "$index" -eq 6 ] || { echo 'Expected six iptv-org sources'; exit 1; }
+          python3 tools/xmltv_combine.py combine --days "$MAX_EPG_DAYS" "$RUNNER_TEMP/es-test-merged.xml" "${guides[@]}"
+          mv "$RUNNER_TEMP/es-test-merged.xml" countries/es-test/EPG.xml
+
+      - name: Publish test EPG
+        if: ${{ env.activeTest == 'true' }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add countries/es-test/EPG.xml
+          if git diff --cached --quiet; then
+            echo 'Test EPG unchanged'
+            exit 0
+          fi
+          git commit -m 'update: EPG es-test from iptv-org'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed"
+          done
+          exit 1

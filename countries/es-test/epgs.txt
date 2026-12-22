@@ -1,0 +1,6 @@
+sites/movistarplus.es/movistarplus.es.channels.xml
+sites/orangetv.orange.es/orangetv.orange.es.channels.xml
+sites/programacion-tv.elpais.com/programacion-tv.elpais.com.channels.xml
+sites/pluto.tv/pluto.tv_es.channels.xml
+sites/plex.tv/plex.tv_es.channels.xml
+sites/telebilbao.es/telebilbao.es.channels.xml
