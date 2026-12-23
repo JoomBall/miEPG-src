@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Tue Dec 22 12:10:19 UTC 2026
+# Fecha: Wed Dec 23 00:17:05 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -90,7 +90,6 @@
 643054b1fc3be59477853717-5eea605574085f0040ddc794 | Toon Goggles
 643054b1fc3be59477853717-5eea71d65252710041e0ccbc | The Reuters 60
 643054b1fc3be59477853717-5ef11485d33ab9004048a1ca | SportsGrid
-643054b1fc3be59477853717-5ef11487d33ab9004048a1d3 | BOOT
 643054b1fc3be59477853717-5ef11487d33ab9004048a1d9 | Revry
 643054b1fc3be59477853717-5ef4e1b40d9ad000423c4430 | Maverick Black Cinema
 643054b1fc3be59477853717-5efe1de6e0b3f5003f5d9f88 | The Bob Ross Channel
@@ -418,7 +417,6 @@
 69b3db5d61e8e298254c7108 | Space Live
 69c5100c3d2597380f0f6422 | Gata salvaje
 69c51060ed1b1f1acb5092dc | Alaska y Mario
-69f8b5e9c2b638404fe8f818 | El último tema
 69fc906b90dc413f536059a1 | H2O &amp; Friends
 6a0c25d1c3b9403659196293 | Terapia con Charlie
 6a0c25fe09705ebdf7e4599a | Pippi Calzaslargas
@@ -591,7 +589,7 @@ Cuatro.es | Cuatro
 Cubavisión Internacional HD | Cubavisión Internacional
 Cubavisión.Internacional.es | Cubavisión Internacional
 Cugat Media | Cugat Media
-Cuéntame | Cuéntame
+Cuéntame Cómo Pasó | Cuéntame Cómo Pasó
 CyLTV.Global.es | CyLTV Global
 DARK | DARK
 DAZN 1 BAR | DAZN 1 BAR
@@ -1229,6 +1227,8 @@ Nautical.Channel.es | Nautical Channel
 Navarra TV 2 | Navarra TV 2
 Navarra TV | Navarra TV
 Navarra.Televisión.es | Navarra Televisión
+Navidad atresplayer | Navidad atresplayer
+Navidad | Navidad
 Negocios TV | Negocios TV
 Negocios.TV.es | Negocios TV
 Neox | Neox
@@ -1237,6 +1237,7 @@ Nick JR | Nick JR
 Nick.Junior.es | Nick Junior
 Nickelodeon HD | Nickelodeon
 Nickelodeon.es | Nickelodeon
+Nostalgia atresplayer | Nostalgia atresplayer
 Nova | Nova
 Nova.es | Nova
 Nuestra Tele Internacional | Nuestra Tele Internacional
