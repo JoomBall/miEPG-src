@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec 24 12:12:10 UTC 2026
+# Fecha: Fri Dec 25 00:17:39 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
