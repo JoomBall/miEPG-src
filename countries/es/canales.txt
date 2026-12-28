@@ -98,6 +98,7 @@ La 2,La 2
 La 7 CyL,La 7 CyL
 La Ocho Mediterráneo,La Ocho Mediterráneo
 La Otra,La Otra
+La Séptima,La Séptima
 La Sexta HD,La Sexta HD
 LaLiga TV Hypermotion HD,LaLiga TV Hypermotion HD
 Lleida TV,Lleida TV
@@ -245,6 +246,7 @@ TV Sabadell - Vallès,TV Sabadell - Vallès
 SkyShowtime,SkyShowtime
 Sol Música,Sol Música
 Somos,Somos
+Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
 Sundance TV,Sundance Tv
 SyFy HD,SyFy HD
