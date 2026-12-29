@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Mon Dec 28 12:10:21 UTC 2026
+# Fecha: Tue Dec 29 00:21:34 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -371,7 +371,6 @@ GB1200013SK | The Cube
 GB1200017W3 | Saturday Kitchen
 GB1300001RX | DW
 GB1300002DM | Yu-Gi-Oh!
-GB1400001E4 | CURIOSITY Now
 GB1500003S4 | Golf Life
 GB1500004BF | Happy Place with Fearne Cotton
 GB1500005UP | Joe Media
@@ -567,7 +566,6 @@ GBBA3300061ME | Real Crime
 GBBB1000005IO | Real Wild
 GBBB1600006RS | Are We There Yet?
 GBBB1600008R3 | GB News
-GBBB3800005QO | XITE Hits
 GBBB38000068U | Deal or No Deal US
 GBBB3800007BN | Survivor
 GBBB4600001IK | Project Runway
@@ -602,7 +600,6 @@ GBBD1100009M9 | So…Real
 GBBD1100013BJ | Zee One
 GBBD1300001WA | Smurf TV
 GBBD19000026B | Trace UK
-GBBD1900008O3 | CNN Headlines International
 GBBD1900009UD | Vevo '70s &amp; '80s
 GBBD2300001C0 | Vevo Hip Hop &amp; R&amp;B
 GBBD23000021U | Transformers
