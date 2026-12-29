@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Tue Dec 29 00:21:34 UTC 2026
+# Fecha: Tue Dec 29 12:11:05 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -566,6 +566,7 @@ GBBA3300061ME | Real Crime
 GBBB1000005IO | Real Wild
 GBBB1600006RS | Are We There Yet?
 GBBB1600008R3 | GB News
+GBBB3800005QO | XITE Hits
 GBBB38000068U | Deal or No Deal US
 GBBB3800007BN | Survivor
 GBBB4600001IK | Project Runway
