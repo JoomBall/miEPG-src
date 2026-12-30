@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Tue Dec 29 12:11:05 UTC 2026
+# Fecha: Wed Dec 30 00:17:56 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -371,6 +371,7 @@ GB1200013SK | The Cube
 GB1200017W3 | Saturday Kitchen
 GB1300001RX | DW
 GB1300002DM | Yu-Gi-Oh!
+GB1400001E4 | CURIOSITY Now
 GB1500003S4 | Golf Life
 GB1500004BF | Happy Place with Fearne Cotton
 GB1500005UP | Joe Media
