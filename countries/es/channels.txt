@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec 31 00:17:35 UTC 2026
+# Fecha: Thu Dec 31 12:10:26 UTC 2026
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -412,14 +412,12 @@
 69148c470155f9b136b5d856 | Pluto TV Snooker 900
 695fd9f0b7aaee65cc031463 | Slam Dunk
 6964d2179ba4ac18051a18ce | Léo Mattéï: Brigada de protección
-696e02423b9ce349c90edef9 | Rally TV
 697a33faf5c44526a1271d55 | Top Gear: Celebrities
 69b3db5d61e8e298254c7108 | Space Live
 69c5100c3d2597380f0f6422 | Gata salvaje
 69c51060ed1b1f1acb5092dc | Alaska y Mario
 69f8b5e9c2b638404fe8f818 | El último tema
 69fc906b90dc413f536059a1 | H2O &amp; Friends
-6a0c25d1c3b9403659196293 | Terapia con Charlie
 6a0c25fe09705ebdf7e4599a | Pippi Calzaslargas
 6a31544f2c1c785c1138dbb1 | Mr. Bean
 6a43c8e19d516ba88f728627 | Tennis Channel
@@ -761,7 +759,7 @@ ES2600005G9 | Crimen - Rakuten TV
 ES26000068D | Estilo y Vida – Rakuten TV
 ES260000700 | Comedia - Rakuten TV
 ES260000968 | Euronews EN DIRECTO
-ES260001081 | 100% Navidad - Rakuten TV
+ES260001081 | En Familia - Rakuten TV
 ES2600012C9 | Películas Románticas - Rakuten TV
 ES2600013H4 | Películas Top - Rakuten TV
 ES2700002YP | Top Gear
@@ -963,7 +961,9 @@ FANPLAY TV Primera Federación 7 | FANPLAY TV Primera Federación 7
 FANPLAY TV Primera Federación 8 | FANPLAY TV Primera Federación 8
 FANPLAY TV Primera Federación 9 | FANPLAY TV Primera Federación 9
 FDF.Telecinco.es | FDF Telecinco
-FIFA+ | FIFA+
+FIBA TV (DAZN) | FIBA TV (DAZN)
+FIFA+ (DAZN) | FIFA+ (DAZN)
+FIFA+ Women (DAZN) | FIFA+ Women (DAZN)
 FOX SPORTS 2 | FOX SPORTS 2
 FOX SPORTS 3 | FOX SPORTS 3
 FOX SPORTS | FOX SPORTS
@@ -1002,6 +1002,8 @@ Fight Time | Fight Time
 FightSports | FightSports
 Flooxer | Flooxer
 FoQ | FoQ
+Fox Footy (DAZN) | Fox Footy (DAZN)
+Fox League (DAZN) | Fox League (DAZN)
 France 2 | France 2
 France 24 (en Francais) | France 24 (en Francais)
 France 5 | France 5
@@ -1318,6 +1320,7 @@ Qello.Concerts.es | Qello Concerts
 Qwest TV | Qwest TV
 RTP Internacional | RTP Internacional
 Radio Televisión Ceuta | Radio Televisión Ceuta
+Rally TV (DAZN) | Rally TV (DAZN)
 Real Madrid TV | Real Madrid TV
 Real.Madrid.TV.es | Real Madrid TV
 Record | Record
