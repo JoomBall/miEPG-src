@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Thu Dec 31 00:18:22 UTC 2026
+# Fecha: Thu Dec 31 12:09:55 UTC 2026
 
 4seven.uk | 4seven
 5.USA.uk | 5 USA
@@ -173,7 +173,6 @@
 691b453846ca5e6d1665f03b | Meet, Marry, Murder
 692ebafce72f03e07e7df985 | Pluto TV American True Crime
 6960c5a906d76f50db2816dc | Cagney &amp; Lacey
-696e024a7e92438c27a425a8 | Rally TV
 698a040b48d98175cb870fc5 | Hoarders
 69b91797611b4a9fce103037 | That Peter Crouch Podcast
 69b917d632eb9227dd6b427e | The Therapy Crouch
@@ -422,7 +421,7 @@ GB2600012R3 | Drama Movies - Rakuten TV
 GB2600013BO | Sci-Fi - Rakuten TV
 GB2600014LQ | Romance Movies - Rakuten TV
 GB2600015OS | Action Movies - Rakuten TV
-GB2600017PX | 100% Christmas - Rakuten TV
+GB2600017PX | Family - Rakuten TV
 GB2600018PD | Top Movies - Rakuten TV
 GB2600019ON | Euronews LIVE
 GB2600020OP | Comedy Movies - Rakuten TV
@@ -570,7 +569,6 @@ GBBB1600008R3 | GB News
 GBBB3800005QO | XITE Hits
 GBBB38000068U | Deal or No Deal US
 GBBB3800007BN | Survivor
-GBBB4600001IK | Project Runway
 GBBB5000002PL | Wild Planet
 GBBC19000017V | Vevo Pop
 GBBC2100002HP | Vevo '90s &amp; '00s
@@ -588,7 +586,7 @@ GBBC900003B2 | That's 80s
 GBBC900004G9 | The Wicked Tuna Channel
 GBBC9000062G | Come Dine With Me
 GBBC900007Q5 | Great! Movies
-GBBC900008L9 | Great! Christmas
+GBBC900008L9 | Great! Romance
 GBBC90001089 | Strongman Champions League
 GBBC900013K9 | Homes Under the Hammer
 GBBC900014LW | Great British Menu
