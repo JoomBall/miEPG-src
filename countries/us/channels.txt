@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Sat Jan  2 00:15:54 UTC 2027
+# Fecha: Sat Jan  2 12:08:33 UTC 2027
 
 51c75f7bb6f26ba1cd00002f | Little Stars Universe
 5421f71da6af422839419cb3 | CNN HEADLINES
@@ -242,7 +242,7 @@
 6334a3355471ee0007609e21 | Home for the Holidays
 6334a3ffdc283500076acf92 | Vevo Holiday
 6334a4d7ae975100073994a2 | Cine navideño
-6334a574605f140007e233c4 | PFL MMA
+6334a574605f140007e233c4 | MVP Combat
 634dacf51d90320007fcd5fa | Star Trek: Voyager
 634ee8f95aa9870007248333 | Confess by Nosey
 634f2610d5023700078f7dee | CBS News Detroit
