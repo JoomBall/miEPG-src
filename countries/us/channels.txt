@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Fri Jan  1 12:10:03 UTC 2027
+# Fecha: Sat Jan  2 00:15:54 UTC 2027
 
 51c75f7bb6f26ba1cd00002f | Little Stars Universe
 5421f71da6af422839419cb3 | CNN HEADLINES
@@ -122,7 +122,6 @@
 5e7cf6c7b156d500078c5f44 | OAN Plus
 5e82530945600e0007ca076c | All Reality WE tv
 5e825550e758c700077b0aef | The Rifleman
-5e82bb378601b80007b4bd78 | The Walking Dead en español
 5e84f54a82f05300080e6746 | America's Test Kitchen
 5e8df4bc16e34700077e77d3 | Western TV
 5e94cd036cc69d0007e8a1ba | Crímenes imperfectos
@@ -183,7 +182,6 @@
 6036e7c385749f00075dbd3b | Pluto TV Game Shows
 603fde9026ecbf0007752c2c | Pluto TV Competition
 604928d54a4f730007ff76bc | CSI en Español
-6049295e7dcef800073c2499 | Star Trek en español
 60492e6d7f3f560007ab0f62 | Estrella News
 60807fd5db701400078219c2 | Ink Master
 609bfa51fbecc1000733152e | Jersey Shore
@@ -269,7 +267,6 @@
 649b6898f2ec0000081a9460 | DAZN Ringside
 649ddbfb6f29ec000874ca9e | Supermarket Sweep
 64b585f84ea480000838e446 | Pluto TV Icons
-64d1606b4c5ed80008e3b8b9 | Dynasty
 64d160f53c785e0008df525e | Top Rank Classics
 64d161c93c785e0008df575e | Vevo Íconos Latinos
 64d2b6bf9b414d0008187d83 | Mayday: Air Disaster
@@ -323,7 +320,6 @@
 666b38a5efa2a10008b15b3a | BET x Tyler Perry Drama
 6675c742ca74680008566b88 | Nash Bridges
 6675c7868768aa0008d7f1c7 | Pokémon
-6675c88da1d7ad00084762cb | Star Trek: The Motion Pictures
 667f2c7b22acab0008b7072b | FOX LOCAL Los Angeles
 667f3852efa2a10008e1e514 | Go Go Gadget!
 667f393836a2f90008fd17c0 | Strawberry Shortcake and Friends
@@ -337,7 +333,6 @@
 66c638726838ee00085ac20d | Andromeda
 66df8a29b25d2b0008fc5fe0 | Love Nature
 66df8aa7abec540008ca8cb6 | Homeful
-66e0b265dd2d690008c5496b | Places &amp; Spaces
 66e0b4536ad04d0008fff4b2 | CNN Originals
 66e0b4866ad04d0008fff4d8 | MythBusters
 66e0b4a3f0f17500085cc268 | Hit Sitcoms
@@ -393,7 +388,6 @@
 68ee9a999938143525bfc385 | Shop LC
 68f690e7a25ba0aab32bed92 | BET Holiday Movies
 68fbf8101d26140175db8b58 | Pluto TV Franchise Favorites
-6913e381b6bf26bb6e798c13 | The X-Files
 691cf0410a78a9ce61ad2121 | America's Funniest Home Videos
 691d1200c2185a44642f5e7c | El Rey Rebel
 69445a9a78c0c45b6c9aa8b9 | TikTok Radio
