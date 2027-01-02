@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Sat Jan  2 00:16:01 UTC 2027
+# Fecha: Sat Jan  2 12:08:40 UTC 2027
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -852,7 +852,6 @@ ESBA3300029UG | El Comisario
 ESBA33000324U | Rugrats
 ESBA3300033PL | Encantador de Perros
 ESBA330004121 | WildEarth
-ESBA3300042Y6 | Trace Latina
 ESBA3300043M0 | Trace Urban
 ESBC1400001L8 | El Confidencial
 ESBC170000388 | WaterBear
