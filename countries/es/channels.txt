@@ -1,6 +1,6 @@
 # Canales disponibles en las fuentes EPG
 # Formato: channel_id | display_name
-# Fecha: Fri Jan  1 12:09:52 UTC 2027
+# Fecha: Sat Jan  2 00:16:01 UTC 2027
 
 #Vamos.es | #Vamos
 1+1 International | 1+1 International
@@ -616,7 +616,6 @@ DAZN LaLiga 6 | DAZN LaLiga 6
 DAZN LaLiga HD | DAZN LaLiga
 DAZN Liga F 2 | DAZN Liga F 2
 DAZN Liga F 3 | DAZN Liga F 3
-DAZN Liga F 4 | DAZN Liga F 4
 DAZN Liga F | DAZN Liga F
 DAZN MotoGP | DAZN MotoGP
 DAZN National League 10 | DAZN National League 10
